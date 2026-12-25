@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+service_account.json
+*.pem
+*.key
+
+# Runtime data (no-sheet mode CSV, logs)
+data/
+*.log
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

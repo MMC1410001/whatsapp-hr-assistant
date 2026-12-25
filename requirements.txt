@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+gspread>=6.0
+APScheduler>=3.10,<4
+tzdata
+openpyxl>=3.1

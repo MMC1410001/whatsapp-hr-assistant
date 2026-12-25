@@ -1,0 +1,11 @@
+services:
+  attendance-bot:
+    build: .
+    ports:
+      - "8010:8010"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data   # no-sheet mode CSV survives restarts
+      - ./service_account.json:/app/service_account.json:ro   # must exist as a FILE before `up`
+    restart: unless-stopped
